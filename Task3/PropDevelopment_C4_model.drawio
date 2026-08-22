@@ -1,5 +1,5 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
-  <diagram name="Bank IT Landscape" id="bank-landscape">
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="2U3somsqwZRXo4m0u084">
     <mxGraphModel dx="3663" dy="1125" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -308,7 +308,7 @@
         </mxCell>
         <mxCell id="nFB4tpNnGNIT1_HhN5Ei-162" connectable="0" parent="nFB4tpNnGNIT1_HhN5Ei-161" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Передача сырых данных&lt;/div&gt;[CDC]" vertex="1">
           <mxGeometry relative="1" x="-0.3918" y="-2" as="geometry">
-            <mxPoint y="1" as="offset" />
+            <mxPoint x="-60" y="1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="nFB4tpNnGNIT1_HhN5Ei-163" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="nFB4tpNnGNIT1_HhN5Ei-181">
@@ -588,7 +588,7 @@
         </object>
         <object placeholders="1" c4Name="Платформа Умного дома (Партнер)" c4Type="Software System" c4Description="Внешняя система управления шлагбаумами и видеодомофонами" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="smarthome-partner">
           <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="2058" y="800" as="geometry" />
+            <mxGeometry height="120" width="240" x="2080" y="800" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="edge-tenant-gw" edge="1" parent="1" source="nFB4tpNnGNIT1_HhN5Ei-181" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="smarthome-gw">
@@ -602,8 +602,8 @@
         <mxCell id="edge-gw-partner" edge="1" parent="1" source="smarthome-gw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="smarthome-partner">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1880" y="1130" />
-              <mxPoint x="1880" y="860" />
+              <mxPoint x="1890" y="1130" />
+              <mxPoint x="1890" y="860" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -612,14 +612,48 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="edge-gw-crm" edge="1" parent="1" source="smarthome-gw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" target="nFB4tpNnGNIT1_HhN5Ei-121">
+        <mxCell id="edge-gw-crm" edge="1" parent="1" source="dmz-boundary" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.647;exitY=0.273;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" target="nFB4tpNnGNIT1_HhN5Ei-121">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1570" y="770" />
+              <mxPoint x="1560" y="770" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="edge-gw-crm-label" connectable="0" parent="edge-gw-crm" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="[REST] Проверка прав (RBAC)" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dmz-boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;dashed=1;fontColor=#666666;align=left;verticalAlign=top;spacingTop=5;spacingLeft=10;" value="DMZ (Perimeter Network)" vertex="1">
+          <mxGeometry height="220" width="340" x="1340" y="1010" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="HashiCorp Vault" c4Type="Container" c4Technology="Vault" c4Description="Secure storage for secrets and mTLS certs" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="vault-container">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="1250" y="1290" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="SIEM" c4Type="Container" c4Technology="Splunk / ELK" c4Description="Security logs analysis and alerting" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="siem-container">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="1550" y="1290" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="edge-gw-vault" edge="1" parent="1" source="smarthome-gw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="vault-container">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-gw-vault-label" connectable="0" parent="edge-gw-vault" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Get secrets (mTLS keys)" vertex="1">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-gw-siem" edge="1" parent="1" source="smarthome-gw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="siem-container">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1570" y="1240" />
+              <mxPoint x="1670" y="1240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-gw-siem-label" connectable="0" parent="edge-gw-siem" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Send audit logs" vertex="1">
           <mxGeometry relative="1" x="-0.1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>

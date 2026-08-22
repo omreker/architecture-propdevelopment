@@ -4,9 +4,9 @@ metadata:
   name: dev-readonly-binding
   namespace: default
 subjects:
-- kind: ServiceAccount
-  name: dev-user
-  namespace: default
+- kind: Group
+  name: developers
+  apiGroup: rbac.authorization.k8s.io
 roleRef:
   kind: Role
   name: developer-readonly
@@ -18,9 +18,9 @@ metadata:
   name: admin-namespace-binding
   namespace: default
 subjects:
-- kind: ServiceAccount
-  name: admin-user
-  namespace: default
+- kind: Group
+  name: ops-admins
+  apiGroup: rbac.authorization.k8s.io
 roleRef:
   kind: Role
   name: namespace-admin
