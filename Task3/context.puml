@@ -1,0 +1,15 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+title Сервисы "Умный дом" - Диаграмма контекста
+
+Person(tenant, "Собственник", "Использует мобильное приложение для доступа к сервисам ЖКУ и умному дому")
+
+System(prop_dev, "PropDevelopment", "IT-продукты компании: онлайн-витрина, сделки, сервисы ЖКУ и умный дом")
+
+System_Ext(smart_home_partner, "Платформа Умного дома (Партнер)", "Внешняя система, предоставляющая API для видеодомофонов и шлагбаумов")
+
+Rel(tenant, prop_dev, "Запросы через мобильное приложение: открыть дверь, просмотр видео")
+Rel(prop_dev, smart_home_partner, "REST / WebSockets: команды управления, запрос видео, синхронизация списков")
+
+@enduml
